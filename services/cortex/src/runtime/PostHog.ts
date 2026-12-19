@@ -38,7 +38,7 @@ export const ErrorReporterLive = Layer.effect(
     return {
       captureException: (error, distinctId = 'server') =>
         Effect.sync(() => {
-          client.captureException(toError(error), distinctId)
+          client.captureException(toError(error), { distinctId })
         }),
       captureEvent: (event, properties, distinctId = 'server') =>
         Effect.sync(() => {
