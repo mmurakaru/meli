@@ -8,7 +8,7 @@ import {
 } from '@/lib/db/queries'
 import type { Workspace } from '@/lib/db/schema'
 
-const STRIPE_API_VERSION = '2026-10-28.endive'
+const STRIPE_API_VERSION = '2026-12-16.endive'
 
 let stripeClient: Stripe | undefined
 
