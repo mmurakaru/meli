@@ -41,7 +41,7 @@
 		"fast-jwt": "^6.3.8",
 		"google-one-tap": "^1.0.6",
 		"jose": "^6.3.1",
-		"lucide-react": "^1.91.0",
+		"lucide-react": "^1.92.0",
 		"meli.js": "1.0.10-alpha",
 		"next": "16.5.1",
 		"papaparse": "^5.7.2",
