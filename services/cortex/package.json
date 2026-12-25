@@ -29,7 +29,7 @@
     "prepublishOnly": "node --run build"
   },
   "dependencies": {
-    "@ai-sdk/openai": "^4.0.138",
+    "@ai-sdk/openai": "^4.0.140",
     "@effect/opentelemetry": "4.2.1",
     "@effect/sql-pg": "4.2.1",
     "@fastify/cors": "^11.4.3",
@@ -45,7 +45,7 @@
     "@opentelemetry/sdk-trace": "3.2.0",
     "@opentelemetry/semantic-conventions": "1.45.0",
     "@scalar/fastify-api-reference": "^1.89.0",
-    "ai": "^7.1.10",
+    "ai": "^7.1.14",
     "bullmq": "^6.7.16",
     "drizzle-orm": "^0.45.4",
     "drizzle-zod": "^0.8.3",
@@ -54,7 +54,7 @@
     "fastify-type-provider-zod": "^7.0.0",
     "ioredis": "^6.2.0",
     "pg": "8.23.1",
-    "posthog-node": "6.10.1",
+    "posthog-node": "6.11.0",
     "zod": "^4.6.7"
   },
   "devDependencies": {
@@ -68,7 +68,7 @@
     "cpy-cli": "^7.0.0",
     "cross-env": "^10.1.0",
     "drizzle-kit": "^0.31.11",
-    "typescript": "7.0.2",
+    "typescript": "7.1.2",
     "vite": "^8.4.4",
     "vitest": "^5.1.2"
   },
