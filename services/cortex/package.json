@@ -29,7 +29,7 @@
     "prepublishOnly": "node --run build"
   },
   "dependencies": {
-    "@ai-sdk/openai": "^4.0.140",
+    "@ai-sdk/openai": "^4.0.141",
     "@effect/opentelemetry": "4.2.1",
     "@effect/sql-pg": "4.2.1",
     "@fastify/cors": "^11.4.3",
@@ -45,7 +45,7 @@
     "@opentelemetry/sdk-trace": "3.2.0",
     "@opentelemetry/semantic-conventions": "1.45.0",
     "@scalar/fastify-api-reference": "^1.89.0",
-    "ai": "^7.1.14",
+    "ai": "^7.1.15",
     "bullmq": "^6.7.16",
     "drizzle-orm": "^0.45.4",
     "drizzle-zod": "^0.8.3",
@@ -54,7 +54,7 @@
     "fastify-type-provider-zod": "^7.0.0",
     "ioredis": "^6.2.0",
     "pg": "8.23.1",
-    "posthog-node": "6.11.0",
+    "posthog-node": "6.13.1",
     "zod": "^4.6.7"
   },
   "devDependencies": {
@@ -83,7 +83,7 @@
     "@esbuild/win32-x64": "^0.28.2",
     "@rollup/rollup-darwin-arm64": "^4.71.0",
     "@rollup/rollup-linux-arm64-gnu": "^4.71.0",
-    "@rollup/rollup-linux-x64-gnu": "^4.71.0",
+    "@rollup/rollup-linux-x64-gnu": "^4.71.1",
     "@rollup/rollup-win32-x64-msvc": "^4.71.0"
   }
 }
