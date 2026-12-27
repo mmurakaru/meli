@@ -46,7 +46,7 @@
     "@opentelemetry/semantic-conventions": "1.45.0",
     "@scalar/fastify-api-reference": "^1.89.0",
     "ai": "^7.1.15",
-    "bullmq": "^6.7.16",
+    "bullmq": "^6.9.0",
     "drizzle-orm": "^0.45.4",
     "drizzle-zod": "^0.8.3",
     "effect": "4.2.1",
