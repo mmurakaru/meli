@@ -339,8 +339,8 @@ importers:
         specifier: ^7.1.15
         version: 7.1.15(zod@4.6.7)
       bullmq:
-        specifier: ^6.7.16
-        version: 6.7.16(ioredis@6.2.0)(pg@8.23.1)
+        specifier: ^6.9.0
+        version: 6.9.0(ioredis@6.2.0)(pg@8.23.1)
       drizzle-orm:
         specifier: ^0.45.4
         version: 0.45.4(@opentelemetry/api@1.10.0)(@types/pg@8.23.1)(gel@2.2.0)(pg@8.23.1)(postgres@4.3.0)
@@ -2957,8 +2957,8 @@ packages:
   buffer-from@1.1.2:
     resolution: {integrity: sha512-E+XQCRwSbaaiChtv6k6Dwgc+bx+Bs6vuKJHHl5kox/BaKbhiXzqQOwK4cO22yElGp2OCmjwVhT3HmxgyPGnJfQ==}
 
-  bullmq@6.7.16:
-    resolution: {integrity: sha512-No/4SifaI6rMsPj3WAt3chR+kAfAto7EHq5htyxqzXUpxPv4aLurCQA3igus0D/3hIvrzaey2GsuYZuT5Bg97A==}
+  bullmq@6.9.0:
+    resolution: {integrity: sha512-35XNWLoMXQkORu/LXpVGjHzs/TMkCNaDtYgg2rEguPQLgRLTEIYmZCZ7iih4Mrj1PQwHDrULER6MVrjnJRDOLg==}
     engines: {node: '>=14.18.0'}
     peerDependencies:
       bullmq-otel: '>=2.0.0'
@@ -6796,7 +6796,7 @@ snapshots:
 
   buffer-from@1.1.2: {}
 
-  bullmq@6.7.16(ioredis@6.2.0)(pg@8.23.1):
+  bullmq@6.9.0(ioredis@6.2.0)(pg@8.23.1):
     dependencies:
       cron-parser: 5.10.7
       msgpackr: 2.1.4
