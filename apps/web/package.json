@@ -26,7 +26,7 @@
 		"@googleapis/sheets": "^18.3.0",
 		"@next/env": "16.5.3",
 		"@t3-oss/env-nextjs": "^0.13.11",
-		"@tanstack/react-table": "^9.3.3",
+		"@tanstack/react-table": "^9.3.5",
 		"@tiptap/core": "^3.35.3",
 		"@tiptap/extension-placeholder": "^3.35.3",
 		"@tiptap/react": "^3.35.3",
@@ -41,7 +41,7 @@
 		"fast-jwt": "^6.3.8",
 		"google-one-tap": "^1.0.6",
 		"jose": "^6.3.1",
-		"lucide-react": "^1.94.0",
+		"lucide-react": "^1.95.0",
 		"meli.js": "1.0.10-alpha",
 		"next": "16.5.3",
 		"papaparse": "^5.7.2",
@@ -68,7 +68,7 @@
 		"tailwindcss": "^4.3.5",
 		"tw-animate-css": "^1.5.0",
 		"typescript": "^7.1.2",
-		"vite": "^8.4.4",
+		"vite": "^8.4.5",
 		"vitest": "^5.1.2"
 	}
 }
