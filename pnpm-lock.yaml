@@ -17,8 +17,8 @@ importers:
   .:
     devDependencies:
       '@biomejs/biome':
-        specifier: ^2.6.11
-        version: 2.6.11
+        specifier: ^2.6.12
+        version: 2.6.12
       '@changesets/cli':
         specifier: ^3.2.0
         version: 3.2.0
@@ -44,8 +44,8 @@ importers:
         specifier: ^0.13.11
         version: 0.13.11(typescript@7.1.2)(zod@4.6.7)
       '@tanstack/react-table':
-        specifier: ^9.3.5
-        version: 9.3.5(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: ^9.3.7
+        version: 9.3.7(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@tiptap/core':
         specifier: ^3.35.3
         version: 3.35.3(@tiptap/pm@3.35.3)
@@ -89,8 +89,8 @@ importers:
         specifier: ^6.3.1
         version: 6.3.1
       lucide-react:
-        specifier: ^1.95.0
-        version: 1.95.0(@types/react@19.3.4)(react@19.3.1)
+        specifier: ^1.96.0
+        version: 1.96.0(@types/react@19.3.4)(react@19.3.1)
       meli.js:
         specifier: 1.0.10-alpha
         version: 1.0.10-alpha
@@ -227,8 +227,8 @@ importers:
         specifier: ^0.7.1
         version: 0.7.1
       lucide-react:
-        specifier: ^1.95.0
-        version: 1.95.0(@types/react@19.3.4)(react@19.3.1)
+        specifier: ^1.96.0
+        version: 1.96.0(@types/react@19.3.4)(react@19.3.1)
       next-themes:
         specifier: ^0.4.6
         version: 0.4.6(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -303,8 +303,8 @@ importers:
         specifier: ^13.2.1
         version: 13.2.1
       '@fastify/jwt':
-        specifier: ^10.2.9
-        version: 10.2.9
+        specifier: ^10.2.10
+        version: 10.2.10
       '@fastify/swagger':
         specifier: ^9.10.0
         version: 9.10.0
@@ -336,8 +336,8 @@ importers:
         specifier: ^1.89.0
         version: 1.89.0
       ai:
-        specifier: ^7.1.17
-        version: 7.1.17(zod@4.6.7)
+        specifier: ^7.1.18
+        version: 7.1.18(zod@4.6.7)
       bullmq:
         specifier: ^6.9.0
         version: 6.9.0(ioredis@6.2.0)(pg@8.23.1)
@@ -363,21 +363,21 @@ importers:
         specifier: 8.23.1
         version: 8.23.1
       posthog-node:
-        specifier: 6.13.2
-        version: 6.13.2(@opentelemetry/api@1.10.0)
+        specifier: 6.13.4
+        version: 6.13.4(@opentelemetry/api@1.10.0)
       zod:
         specifier: ^4.6.7
         version: 4.6.7
     devDependencies:
       '@biomejs/biome':
-        specifier: 2.6.11
-        version: 2.6.11
+        specifier: 2.6.12
+        version: 2.6.12
       '@effect/vitest':
         specifier: 4.2.1
         version: 4.2.1(effect@4.2.1)(vitest@5.1.2)
       '@lokalise/biome-config':
         specifier: ^5.0.0
-        version: 5.0.0(@biomejs/biome@2.6.11)
+        version: 5.0.0(@biomejs/biome@2.6.12)
       '@lokalise/tsconfig':
         specifier: ^5.0.0
         version: 5.0.0
@@ -416,8 +416,8 @@ importers:
         specifier: ^2.6.11
         version: 2.6.11
       '@biomejs/cli-linux-x64':
-        specifier: ^2.6.11
-        version: 2.6.11
+        specifier: ^2.6.12
+        version: 2.6.12
       '@biomejs/cli-win32-x64':
         specifier: ^2.6.11
         version: 2.6.11
@@ -448,8 +448,8 @@ importers:
 
 packages:
 
-  '@ai-sdk/gateway@4.0.178':
-    resolution: {integrity: sha512-vswGthV9Yi+uTmKbtbJkNUqkcBG/aCAQfvZc1dz9roMldNLKuwDLRq/AA1Ud4g8pjVl06HhcPGhK9/pjNXaqHQ==}
+  '@ai-sdk/gateway@4.0.179':
+    resolution: {integrity: sha512-tjhArIMI1QA38O9Ay4njtU3vHevCeZLB4QGY0kwxbyWMCKHykCSLpc7NT5QJQrUC/HQ8WNuBkv+ON/X5JzZmNw==}
     engines: {node: '>=22'}
     peerDependencies:
       zod: ^3.25.76 || ^4.1.8
@@ -495,19 +495,19 @@ packages:
     resolution: {integrity: sha512-6zABk/ECA/QYSCQ1NGiVwwbQerUCZ+TQbp64Q3AgmfNvurHH0j8TtXa1qbShXA6qqkpAj4V5W8pP6mLe1mcMqA==}
     engines: {node: '>=18'}
 
-  '@biomejs/biome@2.6.11':
-    resolution: {integrity: sha512-wq+B0OXvf8+cCQZmkkxA86PGQnzoDnfi5H3fKGMxVSR01eM9ujMHddkTbxGjt1uiUey/H7R6+7NJo7Z6HMY3uA==}
+  '@biomejs/biome@2.6.12':
+    resolution: {integrity: sha512-gOBoblH1yDwGDBlg0uk8lc+Gwynfcj38FzUljRRR+6bG8m+ehK+FjRf3NbrcwRR90v3/4lBs09/Whmfzx+viRA==}
     engines: {node: '>=14.21.3'}
     hasBin: true
 
-  '@biomejs/cli-android-arm64@2.6.11':
-    resolution: {integrity: sha512-Mp37LwQa5Hsx3IllHPxMyLniQVJPeFHkQwdBcALlVdZwvuyCNEnHp/fo+Lr1rngQX61FAvnOPUilGdVvYiOWRg==}
+  '@biomejs/cli-android-arm64@2.6.12':
+    resolution: {integrity: sha512-IomsLUHUkuYpYpouD7AYqECfCM46xsyXemo7xjkd5C+zlcSJvjIPPa0wzzGfTfmCBUiC+rKuW9sXYn0Vfk8tpw==}
     engines: {node: '>=14.21.3'}
     cpu: [arm64]
     os: [android]
 
-  '@biomejs/cli-android-x64@2.6.11':
-    resolution: {integrity: sha512-pNHE2s9meCYIwWKnr0fHFk8ulX9VnViLSaU9xNORk/X9v1ix5EUm70OVok835gUpHQzsWpitRaq5+mul4J1Yew==}
+  '@biomejs/cli-android-x64@2.6.12':
+    resolution: {integrity: sha512-z28SizvS6u+HPCfK/S+3nTGYFyOiGxIopQfJpEJ3aoVqeGNxeFr5pT1lW7BVVMtLNa0z7ksjcee+n75V/rvg+A==}
     engines: {node: '>=14.21.3'}
     cpu: [x64]
     os: [android]
@@ -518,14 +518,20 @@ packages:
     cpu: [arm64]
     os: [darwin]
 
-  '@biomejs/cli-darwin-x64@2.6.11':
-    resolution: {integrity: sha512-Q0WT/oGzn8DOHqdR+mVwkoiFUSHJRYdArczwmJI8Jlegb3wKXGUBUyhggCsIrAaTEGwCd58K5lKiuWJPicyHEw==}
+  '@biomejs/cli-darwin-arm64@2.6.12':
+    resolution: {integrity: sha512-vr6zQkC+ZFPbKWaoO4PKNPy/mW/zRT+OoEj4GiZhWuRQqZKECen+VY9RVeWYl6gTkiuOIQFsrjOA1M9jtimF9A==}
+    engines: {node: '>=14.21.3'}
+    cpu: [arm64]
+    os: [darwin]
+
+  '@biomejs/cli-darwin-x64@2.6.12':
+    resolution: {integrity: sha512-+BJVm/dCeYKnWnlsnM1NKt1Gaix31R3NN9BP9T9gTIxJe81nLmeqmtRoaD2EVdcUzmf24y5HltNxStKZA+KUGQ==}
     engines: {node: '>=14.21.3'}
     cpu: [x64]
     os: [darwin]
 
-  '@biomejs/cli-linux-arm64-musl@2.6.11':
-    resolution: {integrity: sha512-baKZkRaI7Rpg/5MD4lUtN9hHWA7Zyt76c87Tz8MdYzf4xCmfKMXMD6N0yeMUIbbP90CuRArveB9FhfUFJMV5Ag==}
+  '@biomejs/cli-linux-arm64-musl@2.6.12':
+    resolution: {integrity: sha512-Bb+f8G090Id/nwU0JZ5wim/B5yvc8WneKrvKuSkHhBjohMhPPLB470HkcZFXMVUHo9+wDafyCwA7JdARsNTkqQ==}
     engines: {node: '>=14.21.3'}
     cpu: [arm64]
     os: [linux]
@@ -538,28 +544,41 @@ packages:
     os: [linux]
     libc: [glibc]
 
-  '@biomejs/cli-linux-x64-musl@2.6.11':
-    resolution: {integrity: sha512-bSmJtJWHhdKKpw8sxhPZgHLOeLlcAtC6uXsfUQ+8qLxHwE3zTHYBG766JAvMMkc+MxEa6I5wt9tT2oCWmHUbtA==}
+  '@biomejs/cli-linux-arm64@2.6.12':
+    resolution: {integrity: sha512-svID4XcOK/+/UHp6g0zdxoomMs2lNKFBVq3/92w95FGUV3AWfcA6Oi/Rl8pqT6h0kUPFqlZTtd/oSlyXQIuIBQ==}
+    engines: {node: '>=14.21.3'}
+    cpu: [arm64]
+    os: [linux]
+    libc: [glibc]
+
+  '@biomejs/cli-linux-x64-musl@2.6.12':
+    resolution: {integrity: sha512-VJfiN8dhl4X3OIqFPEArb4mDpZIkXZIQ87QuldjNgECPm7qJBYTpWxzGKHK+e5dTEYf7VxMgObzASAUZiQK2DA==}
     engines: {node: '>=14.21.3'}
     cpu: [x64]
     os: [linux]
     libc: [musl]
 
-  '@biomejs/cli-linux-x64@2.6.11':
-    resolution: {integrity: sha512-iibg22h3K7L8/QyoKbw+aVR3t4Is/k/n0Ak2Bu+kxqlVhKvhrk10DZkvyAP6xxN7XJXtJi0fG2KPgG8bmsVwmw==}
+  '@biomejs/cli-linux-x64@2.6.12':
+    resolution: {integrity: sha512-EcrU1ZkYOeGu6lzA5SGqtb2VwJlU3oYg9s5e5X8stKwcPO6KnOT4pZnMAxq6T9iTUbOgT1v5TG2jLjKkM3dTAg==}
     engines: {node: '>=14.21.3'}
     cpu: [x64]
     os: [linux]
     libc: [glibc]
 
-  '@biomejs/cli-win32-arm64@2.6.11':
-    resolution: {integrity: sha512-Ihg71B52msrK8ioEQFGtnlRl5h0UFqaJCyJ/sbfzm2WgKVyg9oLQjHvDkKIhy+2okRWhwpWxwi485PbhO5wh0g==}
+  '@biomejs/cli-win32-arm64@2.6.12':
+    resolution: {integrity: sha512-1vENcqyuHk6T7BhHofv5WwEjqJe4l2GFYEsSuWdLPqeliWMuS4/DLJ7tE759KlVukKcX9W1+u22Wngfr/7w5lQ==}
     engines: {node: '>=14.21.3'}
     cpu: [arm64]
     os: [win32]
 
   '@biomejs/cli-win32-x64@2.6.11':
     resolution: {integrity: sha512-437Nx3EftvyX0c6HwOPmtehmgjLR5sROsNEilp7sb+6rUmYPTjItsC6AG+Cuhp/xbgi0deMQ9+lyo1CKvxwHJQ==}
+    engines: {node: '>=14.21.3'}
+    cpu: [x64]
+    os: [win32]
+
+  '@biomejs/cli-win32-x64@2.6.12':
+    resolution: {integrity: sha512-qhKrlRlhBo0gnkcWEgewBMBnq9Czv79vZvywR6PtVPO72KLdLF5pjsL+tOSSxXeCtHCCjObsEg+RLjF3L33sNw==}
     engines: {node: '>=14.21.3'}
     cpu: [x64]
     os: [win32]
@@ -1008,6 +1027,9 @@ packages:
   '@fastify/error@4.3.0':
     resolution: {integrity: sha512-mtIdc4R7HnUMOuUDQgnJkEF+Omr2p3JrSSJ44+RME/eAQ5TqdDy5MvXAjze/RyVHhJckuJKkXnMhKfPmFMKqyA==}
 
+  '@fastify/error@5.0.0':
+    resolution: {integrity: sha512-f4/7r4hRbG3rh8a5psj+li3JqwNMRSz4DXpEFqCXGaftdoC8pKUB1lZrg7jfyLikf29fzln41udh9IiIWZ6V7Q==}
+
   '@fastify/fast-json-stringify-compiler@5.2.0':
     resolution: {integrity: sha512-LPTVA0w4oPITWHAvox9NgI1rDSrjUnjxX6QN5MCb9FY+HqvDsUmgLucbj9eQakqC8lYwO7UgkDPHEQLJNl9vtg==}
 
@@ -1017,8 +1039,8 @@ packages:
   '@fastify/helmet@13.2.1':
     resolution: {integrity: sha512-MRrH6nA7Xx89yJqYgycvVfzAnXsfoZtpFVRyqy7Kt+WphRDRsnSKjBTHbzruw9sRVGGwW6CcHRliFL7ycRDeiQ==}
 
-  '@fastify/jwt@10.2.9':
-    resolution: {integrity: sha512-jkjTnL6MVKuSw/cyP9ax1N7gY3/ISNzvKC6hlGF2y4AU5kLN9BuI0VqNxBjnbZa3qZp+jwVFVkxhn7kYrmF//w==}
+  '@fastify/jwt@10.2.10':
+    resolution: {integrity: sha512-oX1yIVJ1RTeZs2q0DI1wh5P0CYDTq0OA6+ppr04U18Mr7Wh5V+fuuGKlIO1sbh9lBr5r0AnGK9ZA6bYwq4h1TQ==}
 
   '@fastify/merge-json-schemas@0.2.2':
     resolution: {integrity: sha512-d/gx9sRbUCVgGRGzma46wLcwiY8noTqO2Nmjg/vbTARxHRE5bdh5PIL8s97Lt1X7ScRWRW52eVYxwIoPwIdVUA==}
@@ -1649,8 +1671,8 @@ packages:
     resolution: {integrity: sha512-pOr5+q1fLYKwFN3LAJuGZEnfXDcQ73zqgDHMtGy+K+uIoUqyY+6MeDCWFwfu+4EFuq76I5EPFofoNAI+Bmmq4A==}
     engines: {node: '>=22.13'}
 
-  '@posthog/core@1.74.1':
-    resolution: {integrity: sha512-OTUJvP0UNvIKsrdlbKDswik6oH9AyyCKGbfekdvgqMrEcxrQ3NlAJopP2zyS6rfOLbE6ct8C4GNgRGVx1Dg2Fw==}
+  '@posthog/core@1.74.3':
+    resolution: {integrity: sha512-Gtpm7ysRgBVgxi+HRcaAczeGvIr5fiz6xh1w6eNFSJMJQe601csq/tUlXzk8qF1VaKJiyiInAZXR23fNzntLyw==}
 
   '@posthog/types@1.430.2':
     resolution: {integrity: sha512-lArG9BNKELOS0nf2POs5muxeouUjc8ZkLx/Dy5dVk0dLoL5v8UygaySyGfMdTlw9GsbLRspNVw+0Ctz86rYwCA==}
@@ -2426,8 +2448,8 @@ packages:
       '@types/react':
         optional: true
 
-  '@tanstack/react-table@9.3.5':
-    resolution: {integrity: sha512-e5R8X54hnx4O+RGa0xxZrtq0gKKPwF0RA1uO1Yok1bxhFUR3s0sfXfXWcFSLAYO3gu+qZodctBHd9Cb/5VQSQw==}
+  '@tanstack/react-table@9.3.7':
+    resolution: {integrity: sha512-x9LUOPHPDDa7wj7xy+0NxCjOM2/UvwFokgiQhtdQjjd1LgG7mUl6XWAHP+RIWmAs9S/fAtHTkO60RlF55UrpnQ==}
     engines: {node: '>=20'}
     peerDependencies:
       react: '>=18'
@@ -2435,8 +2457,8 @@ packages:
   '@tanstack/store@0.11.3':
     resolution: {integrity: sha512-/Mt3h2Qe67HmRMc5SJ+8jM2Fp7O4fBbwOlS0ujUvx34KgAvkvdLSHrJatv0PJG5fbvlDsACTawMMY4ptCpVI8w==}
 
-  '@tanstack/table-core@9.3.5':
-    resolution: {integrity: sha512-1kKbQud+C0dmai7M9UCUtEYoF/ivDNSSw6USWClWA2VwMbUOUSU9OZT8OPuO8nUNQhiNaBzpkDAbFWrW4mRQ7g==}
+  '@tanstack/table-core@9.3.7':
+    resolution: {integrity: sha512-0D9ii8HNe+Age0UbklhwG3AJfim+vXwuwljfa+UNfuNHG0nKFeVCahryRTKkLgBp5K5/gbhLkgz2nOE6uD1TEA==}
     engines: {node: '>=20'}
 
   '@tiptap/core@3.35.3':
@@ -2871,8 +2893,8 @@ packages:
     resolution: {integrity: sha512-MnA+YT8fwfJPgBx3m60MNqakm30XOkyIoH1y6huTQvC0PwZG7ki8NacLBcrPbNoo8vEZy7Jpuk7+jMO+CUovTQ==}
     engines: {node: '>= 14'}
 
-  ai@7.1.17:
-    resolution: {integrity: sha512-tGMZeaK50RtHaPkBnIdps2TqA7wHp6TmFT7fppwlxpXz/6MO6b/LBRLUdfpCjFtuLCH5JKmdLNUSZkS3mkBvnw==}
+  ai@7.1.18:
+    resolution: {integrity: sha512-WtmH6b7J2cn3T++fSXhv6MiTI7O16icxaEtjJDzvnLaY+1IpJ3IAjruzFIPk1Sd4KUX2DqCDZBlDwa74OsRV2w==}
     engines: {node: '>=22'}
     peerDependencies:
       zod: ^3.25.76 || ^4.1.8
@@ -3714,8 +3736,8 @@ packages:
   linkifyjs@4.4.0:
     resolution: {integrity: sha512-InTexvtbai+2c+dEVGcc6O6P2DMVIiwD9a/i4zFroazOIYLOS6FSVmAJ7kFeumnCMx6/gQqNAkbUvgMubV4+MA==}
 
-  lucide-react@1.95.0:
-    resolution: {integrity: sha512-fPg1dm4dSJH0dxfjPSm08KfAXWxOm4p/uUJABiN4usg3fYueVD7pMkp7ndtHigv84aKGSTQFnpdN41f8cP0Bfg==}
+  lucide-react@1.96.0:
+    resolution: {integrity: sha512-ctA7nWIg+xWPGZZDZbvoQuwelmaE0jFLu4NDujKRCLvIH49gV7K/IC0ed+B45YeKo3Gxkd7cEnbups/9k07hhw==}
     peerDependencies:
       '@types/react': 19.3.4
       react: ^16.5.1 || ^17.0.0 || ^18.0.0 || ^19.0.0
@@ -4020,8 +4042,8 @@ packages:
     resolution: {integrity: sha512-szNqTXEd4J7oYteLv420B2uDz1dVciUuS15aLjiJUdLma3vRpgxXJgX6cbYiAK8BfLmSwhhdnqe8xgC5Dsuy2w==}
     engines: {node: '>=18'}
 
-  posthog-node@6.13.2:
-    resolution: {integrity: sha512-S34ZDK7I4IpxMWcho/tK7d6hxwR8Nw1GvAQMohU56aH20Isu0x4MCHgVe/Sef888XzNNDq7y1JQpeH/2IGn/gA==}
+  posthog-node@6.13.4:
+    resolution: {integrity: sha512-dePaLtujaXExVI4NxGntk2WSs6j4Zy2N1pzKedcBwNav5Q2S47R9SCaoxd32leqy7eR9h1RhdEaJc+OuYOj56w==}
     engines: {node: '>=22.22.0'}
     peerDependencies:
       '@opentelemetry/api': ^1.2.0
@@ -4676,7 +4698,7 @@ packages:
 
 snapshots:
 
-  '@ai-sdk/gateway@4.0.178(zod@4.6.7)':
+  '@ai-sdk/gateway@4.0.179(zod@4.6.7)':
     dependencies:
       '@ai-sdk/provider': 4.0.43
       '@ai-sdk/provider-utils': 5.0.98(zod@4.6.7)
@@ -4718,47 +4740,56 @@ snapshots:
 
   '@bcoe/v8-coverage@1.0.2': {}
 
-  '@biomejs/biome@2.6.11':
+  '@biomejs/biome@2.6.12':
     optionalDependencies:
-      '@biomejs/cli-android-arm64': 2.6.11
-      '@biomejs/cli-android-x64': 2.6.11
-      '@biomejs/cli-darwin-arm64': 2.6.11
-      '@biomejs/cli-darwin-x64': 2.6.11
-      '@biomejs/cli-linux-arm64': 2.6.11
-      '@biomejs/cli-linux-arm64-musl': 2.6.11
-      '@biomejs/cli-linux-x64': 2.6.11
-      '@biomejs/cli-linux-x64-musl': 2.6.11
-      '@biomejs/cli-win32-arm64': 2.6.11
-      '@biomejs/cli-win32-x64': 2.6.11
+      '@biomejs/cli-android-arm64': 2.6.12
+      '@biomejs/cli-android-x64': 2.6.12
+      '@biomejs/cli-darwin-arm64': 2.6.12
+      '@biomejs/cli-darwin-x64': 2.6.12
+      '@biomejs/cli-linux-arm64': 2.6.12
+      '@biomejs/cli-linux-arm64-musl': 2.6.12
+      '@biomejs/cli-linux-x64': 2.6.12
+      '@biomejs/cli-linux-x64-musl': 2.6.12
+      '@biomejs/cli-win32-arm64': 2.6.12
+      '@biomejs/cli-win32-x64': 2.6.12
 
-  '@biomejs/cli-android-arm64@2.6.11':
+  '@biomejs/cli-android-arm64@2.6.12':
     optional: true
 
-  '@biomejs/cli-android-x64@2.6.11':
+  '@biomejs/cli-android-x64@2.6.12':
     optional: true
 
   '@biomejs/cli-darwin-arm64@2.6.11':
     optional: true
 
-  '@biomejs/cli-darwin-x64@2.6.11':
+  '@biomejs/cli-darwin-arm64@2.6.12':
     optional: true
 
-  '@biomejs/cli-linux-arm64-musl@2.6.11':
+  '@biomejs/cli-darwin-x64@2.6.12':
+    optional: true
+
+  '@biomejs/cli-linux-arm64-musl@2.6.12':
     optional: true
 
   '@biomejs/cli-linux-arm64@2.6.11':
     optional: true
 
-  '@biomejs/cli-linux-x64-musl@2.6.11':
+  '@biomejs/cli-linux-arm64@2.6.12':
     optional: true
 
-  '@biomejs/cli-linux-x64@2.6.11':
+  '@biomejs/cli-linux-x64-musl@2.6.12':
     optional: true
 
-  '@biomejs/cli-win32-arm64@2.6.11':
+  '@biomejs/cli-linux-x64@2.6.12':
+    optional: true
+
+  '@biomejs/cli-win32-arm64@2.6.12':
     optional: true
 
   '@biomejs/cli-win32-x64@2.6.11':
+    optional: true
+
+  '@biomejs/cli-win32-x64@2.6.12':
     optional: true
 
   '@changesets/apply-release-plan@8.2.0':
@@ -5089,6 +5120,8 @@ snapshots:
 
   '@fastify/error@4.3.0': {}
 
+  '@fastify/error@5.0.0': {}
+
   '@fastify/fast-json-stringify-compiler@5.2.0':
     dependencies:
       fast-json-stringify: 7.4.1
@@ -5100,9 +5133,9 @@ snapshots:
       fastify-plugin: 6.0.1
       helmet: 8.3.1
 
-  '@fastify/jwt@10.2.9':
+  '@fastify/jwt@10.2.10':
     dependencies:
-      '@fastify/error': 4.3.0
+      '@fastify/error': 5.0.0
       '@lukeed/ms': 2.0.2
       fast-jwt: 6.3.8
       fastify-plugin: 6.0.1
@@ -5311,9 +5344,9 @@ snapshots:
       '@jridgewell/resolve-uri': 3.1.3
       '@jridgewell/sourcemap-codec': 1.6.0
 
-  '@lokalise/biome-config@5.0.0(@biomejs/biome@2.6.11)':
+  '@lokalise/biome-config@5.0.0(@biomejs/biome@2.6.12)':
     dependencies:
-      '@biomejs/biome': 2.6.11
+      '@biomejs/biome': 2.6.12
 
   '@lokalise/tsconfig@5.0.0': {}
 
@@ -5613,7 +5646,7 @@ snapshots:
 
   '@pnpm/deps.graph-sequencer@1100.0.1': {}
 
-  '@posthog/core@1.74.1':
+  '@posthog/core@1.74.3':
     dependencies:
       '@posthog/types': 1.430.2
 
@@ -6316,10 +6349,10 @@ snapshots:
     optionalDependencies:
       '@types/react': 19.3.4
 
-  '@tanstack/react-table@9.3.5(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@tanstack/react-table@9.3.7(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@tanstack/react-store': 0.11.4(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@tanstack/table-core': 9.3.5
+      '@tanstack/table-core': 9.3.7
       react: 19.3.1
     transitivePeerDependencies:
       - '@types/react'
@@ -6327,7 +6360,7 @@ snapshots:
 
   '@tanstack/store@0.11.3': {}
 
-  '@tanstack/table-core@9.3.5':
+  '@tanstack/table-core@9.3.7':
     dependencies:
       '@tanstack/store': 0.11.3
 
@@ -6707,9 +6740,9 @@ snapshots:
 
   agent-base@7.1.4: {}
 
-  ai@7.1.17(zod@4.6.7):
+  ai@7.1.18(zod@4.6.7):
     dependencies:
-      '@ai-sdk/gateway': 4.0.178(zod@4.6.7)
+      '@ai-sdk/gateway': 4.0.179(zod@4.6.7)
       '@ai-sdk/provider': 4.0.43
       '@ai-sdk/provider-utils': 5.0.98(zod@4.6.7)
       zod: 4.6.7
@@ -7502,7 +7535,7 @@ snapshots:
 
   linkifyjs@4.4.0: {}
 
-  lucide-react@1.95.0(@types/react@19.3.4)(react@19.3.1):
+  lucide-react@1.96.0(@types/react@19.3.4)(react@19.3.1):
     dependencies:
       react: 19.3.1
     optionalDependencies:
@@ -7793,9 +7826,9 @@ snapshots:
 
   postgres@4.3.0: {}
 
-  posthog-node@6.13.2(@opentelemetry/api@1.10.0):
+  posthog-node@6.13.4(@opentelemetry/api@1.10.0):
     dependencies:
-      '@posthog/core': 1.74.1
+      '@posthog/core': 1.74.3
     optionalDependencies:
       '@opentelemetry/api': 1.10.0
 
