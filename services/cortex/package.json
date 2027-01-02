@@ -73,10 +73,10 @@
     "vitest": "^5.1.2"
   },
   "optionalDependencies": {
-    "@biomejs/cli-darwin-arm64": "^2.6.11",
-    "@biomejs/cli-linux-arm64": "^2.6.11",
+    "@biomejs/cli-darwin-arm64": "^2.6.12",
+    "@biomejs/cli-linux-arm64": "^2.6.12",
     "@biomejs/cli-linux-x64": "^2.6.12",
-    "@biomejs/cli-win32-x64": "^2.6.11",
+    "@biomejs/cli-win32-x64": "^2.6.12",
     "@esbuild/darwin-arm64": "^0.28.2",
     "@esbuild/linux-arm64": "^0.28.2",
     "@esbuild/linux-x64": "^0.28.2",
