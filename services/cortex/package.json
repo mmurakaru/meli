@@ -81,9 +81,9 @@
     "@esbuild/linux-arm64": "^0.28.2",
     "@esbuild/linux-x64": "^0.28.2",
     "@esbuild/win32-x64": "^0.28.2",
-    "@rollup/rollup-darwin-arm64": "^4.71.0",
-    "@rollup/rollup-linux-arm64-gnu": "^4.71.0",
-    "@rollup/rollup-linux-x64-gnu": "^4.71.1",
-    "@rollup/rollup-win32-x64-msvc": "^4.71.0"
+    "@rollup/rollup-darwin-arm64": "^5.0.4",
+    "@rollup/rollup-linux-arm64-gnu": "^5.0.4",
+    "@rollup/rollup-linux-x64-gnu": "^5.0.4",
+    "@rollup/rollup-win32-x64-msvc": "^5.0.4"
   }
 }
